@@ -12,7 +12,7 @@
 
 ## 🧠 About Me
 
-- 🎓 I’m a **19-year-old software engineering student** at [42 Lausanne](https://42lausanne.ch/ecole-developpeur/).
+- 🎓 I’m a **20-year-old software engineering student** at [42 Lausanne](https://42lausanne.ch/ecole-developpeur/).
 - 💻 I specialize in **C** & **C++** with a strong foundation in low-level programming.
 - 🛠️ I love building software that’s efficient, scalable, and close to the hardware.
 - 🌱 Participated in the 2025 Hackathon at the University of St. Gallen.
